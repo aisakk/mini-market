@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p1",
+    "name": "Guantes GN102",
+    "price": 59.9,
+    "isAvailable": true,
+    "category": "gloves",
+    "image": "https://images.pexels.com/photos/4393668/pexels-photo-4393668.jpeg?auto=compress&cs=tinysrgb&w=300"
+  },
+  {
+    "id": "p2",
+    "name": "Casco CS433",
+    "price": 79.9,
+    "isAvailable": false,
+    "category": "headgear",
+    "image": "https://images.pexels.com/photos/163324/sport-trekking-mountain-hiking-163324.jpeg?auto=compress&cs=tinysrgb&w=300"
+  },
+  {
+    "id": "p3",
+    "name": "Bolsa AC990",
+    "price": 24.5,
+    "isAvailable": true,
+    "category": "bag",
+    "image": "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=300"
+  },
+  {
+    "id": "p4",
+    "name": "Zapatillas SP200",
+    "price": 89.99,
+    "isAvailable": true,
+    "category": "footwear",
+    "image": "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=300"
+  },
+  {
+    "id": "p5",
+    "name": "Chaqueta TH550",
+    "price": 129.50,
+    "isAvailable": true,
+    "category": "clothing",
+    "image": "https://images.pexels.com/photos/1232594/pexels-photo-1232594.jpeg?auto=compress&cs=tinysrgb&w=300"
+  },
+  {
+    "id": "p6",
+    "name": "Mochila BK400",
+    "price": 45.75,
+    "isAvailable": false,
+    "category": "bag",
+    "image": "https://images.pexels.com/photos/1191579/pexels-photo-1191579.jpeg?auto=compress&cs=tinysrgb&w=300"
+  },
+  {
+    "id": "p7",
+    "name": "Gorra CP220",
+    "price": 19.99,
+    "isAvailable": true,
+    "category": "headgear",
+    "image": "https://images.pexels.com/photos/1192609/pexels-photo-1192609.jpeg?auto=compress&cs=tinysrgb&w=300"
+  },
+  {
+    "id": "p8",
+    "name": "Cinturón BT330",
+    "price": 35.00,
+    "isAvailable": true,
+    "category": "accessories",
+    "image": "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=300"
+  }
+]
